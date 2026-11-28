@@ -1,0 +1,7 @@
+#Hiding java backend from branch
+.idea
+/api/*
+/core/*
+/fetcher/*
+/persistence/*
+/shop-simulator/*
