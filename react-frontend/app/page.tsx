@@ -1,8 +1,12 @@
+import Form from "next/form";
+
 export default function Home() {
   return (
     <div>
-      <h1>Price Monitoring System</h1>
-      <p>Welcome to the Price Monitoring System!</p>
+      <Form action="/search">
+        <input type="text" name="q" placeholder="Search for products..." />
+        <button type="submit">Search</button>
+      </Form>
     </div>
   );
 }
