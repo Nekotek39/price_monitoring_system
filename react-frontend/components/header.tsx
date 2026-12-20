@@ -10,12 +10,6 @@ export default function Header() {
                 className="">
                     <p>Home</p>
                 </Link>
-                <Link
-                href="/search"
-                key="search-link"
-                className="">
-                    <p>Search</p>
-                </Link>
             </nav>
         </header>
     );
