@@ -20,7 +20,7 @@ const openSans = Open_Sans({
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode } >) {
   return (
     <html lang="pl" className={`${openSans.className} antialiased`}>
-      <body className="min-h-full flex flex-col" >
+      <body className="min-h-full flex flex-col m-8" >
         <Header />
         <Suspense fallback={<div>Loading...</div>}>
         {children}

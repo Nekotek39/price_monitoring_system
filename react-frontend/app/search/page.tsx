@@ -22,9 +22,9 @@ async function ResultsContent({ query }: { query: string }) {
         }
         return (
             queryData.map((queryItem: JSON) => (
-                <div key={queryItem.id}>
+                <div key={queryItem.id} className="bg-neutral-300 rounded-md p-4 m-4 ">
                     <Link href={`/search/${queryItem.id}`}>
-                        <h1 className="text-2xl font-bold mb-4">{queryItem.name}</h1>
+                        <h1 className="text-lg font-bold mb-4">{queryItem.name}</h1>
                     </Link>
                 </div>
             ))
